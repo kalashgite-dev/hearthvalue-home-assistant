@@ -29,8 +29,8 @@
 
 | | |
 | --- | --- |
-| ![Hero](docs/screenshots/01-home-hero.jpg) | ![Predictor](docs/screenshots/02-predictor.jpg) |
-| ![Model Lab](docs/screenshots/04-model-lab.jpg) | ![Data Explorer](docs/screenshots/06-data-explorer.jpg) |
+| ![Hero](docs/screenshots/01-home-hero.jpg.jpeg) | ![Predictor](docs/screenshots/02-predictor.jpg.jpeg) |
+| ![Model Lab](docs/screenshots/04-model-lab.jpg.jpeg) | ![Data Explorer](docs/screenshots/06-data-explorer.jpg.jpeg) |
 
 Full-page captures are in `docs/screenshots/`.
 
